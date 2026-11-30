@@ -413,6 +413,10 @@ swift test --no-parallel -Xswiftc -warnings-as-errors   # what CI runs
 
 Tests never touch the network: a recording `URLProtocol` sits behind the consent protocol.
 
+## Platform support
+
+`ReportsKit` builds for macOS 15.4+, iOS 18.4+ and tvOS 18.4+. tvOS support is additive: no API was guarded, deprecated or removed for the new platform, and the privacy profiles, metrics and transport-level consent gate behave identically on Apple TV.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
