@@ -16,12 +16,12 @@ It is meant to be used with a DSN whose host is a reverse proxy you control (for
 [`reports.caplaz.com`](https://github.com/caplaz/reports-proxy), a Cloudflare Worker), so the
 app never talks to `*.sentry.io` and Sentry never sees the user's IP address.
 
-Requires macOS 15.4+ / iOS 18.4+, Swift 5.10+.
+Requires macOS 15.4+ / iOS 18.4+ / tvOS 18.4+, Swift 5.10+.
 
 ## Installation
 
 ```swift
-.package(url: "https://github.com/caplaz/reports-swift.git", from: "0.3.0")
+.package(url: "https://github.com/caplaz/reports-swift.git", from: "0.4.1")
 ```
 
 and add the `ReportsKit` product to your app target.

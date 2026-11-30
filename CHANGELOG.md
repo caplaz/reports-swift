@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 — 2026-11-29
+
+### Added
+
+- tvOS 18.4 support: the package now builds for Apple TV. No API was guarded or removed; the existing privacy profiles, metrics and consent gate are unchanged on tvOS.
+
 ## 0.4.0 — 2026-11-24
 
 ### Added
